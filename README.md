@@ -106,7 +106,7 @@ Tools that only show public information work without an account. The first time 
 
 - No payment happens in the chat. Booking tools return a link, and the player confirms and pays on courtpass.com.
 - Every tool has a title and read-only or destructive annotations, so your client can ask before it runs one that changes something.
-- Cancelling a booking or a booking request shows a preview first and goes ahead only after you confirm.
+- Cancelling a booking or a booking request, declining a request and removing a court block all show a preview first and go ahead only after you confirm.
 - Tools only return data the signed-in account is allowed to see.
 
 ## Privacy and support
